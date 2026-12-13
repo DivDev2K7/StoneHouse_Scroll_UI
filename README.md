@@ -1,6 +1,6 @@
 # Stone House Scroll UI
 
-An immersive scroll-driven experience for **Stone House** â€” a private residence at Morne Clair on the leeward coast of the West Indies. Built as a cinematic scroll narrative where the camera flight through the house becomes the playhead of a film, driven entirely by scroll position.
+An immersive scroll-driven experience for **Stone House** — a private residence at Morne Clair on the leeward coast of the West Indies. Built as a cinematic scroll narrative where the camera flight through the house becomes the playhead of a film, driven entirely by scroll position.
 
 ## Live Demo
 
@@ -10,21 +10,21 @@ An immersive scroll-driven experience for **Stone House** â€” a private res
 
 This project creates a unique storytelling experience where scroll position drives a 20-second camera flight film:
 
-- **Over the forest ridge** â†’ opening invitation
-- **Up stone steps** â†’ material narrative
-- **Under the timber roof** â†’ architecture & shade
-- **At the glass wall** â†’ three words (Stone, Shadow, Air) gathering across panes
-- **Through opening doors** â†’ sound activates
-- **Along the infinity pool** â†’ light on water
-- **Over the pool's edge** â†’ final line rises from behind water
+- **Over the forest ridge** → opening invitation
+- **Up stone steps** → material narrative
+- **Under the timber roof** → architecture & shade
+- **At the glass wall** → three words (Stone, Shadow, Air) gathering across panes
+- **Through opening doors** → sound activates
+- **Along the infinity pool** → light on water
+- **Over the pool's edge** → final line rises from behind water
 
 ### Key Features
 
-- **Scroll-synced video playback** â€” The film seeks to exact frames matching scroll progress, with variable pacing (slow zones for reading, fast travel between)
-- **Spatial typography** â€” Text placed in film coordinates, not window coordinates; stays on the ceiling/glass/water at any aspect ratio
-- **Immersive spatial audio** â€” 5 ambient loops (birds, forest, surf, pool water, room tone) + bird calls + door slide, mixed by camera position
-- **Reduced motion support** â€” Full still-frame fallback with all content accessible
-- **Responsive down to mobile** â€” Layout adapts from cinematic wide to stacked narrow
+- **Scroll-synced video playback** — The film seeks to exact frames matching scroll progress, with variable pacing (slow zones for reading, fast travel between)
+- **Spatial typography** — Text placed in film coordinates, not window coordinates; stays on the ceiling/glass/water at any aspect ratio
+- **Immersive spatial audio** — 5 ambient loops (birds, forest, surf, pool water, room tone) + bird calls + door slide, mixed by camera position
+- **Reduced motion support** — Full still-frame fallback with all content accessible
+- **Responsive down to mobile** — Layout adapts from cinematic wide to stacked narrow
 
 ## Tech Stack
 
@@ -69,19 +69,19 @@ npm run preview
 
 ```
 src/
-â”œâ”€â”€ components/
-â”‚   â”œâ”€â”€ demo.tsx                 # Demo wrapper with fonts
-â”‚   â””â”€â”€ ui/
-â”‚       â””â”€â”€ stone-house-scroll-hero.tsx  # Main scroll experience component
-â”œâ”€â”€ assets/
-â”‚   â”œâ”€â”€ hero.png
-â”‚   â”œâ”€â”€ react.svg
-â”‚   â””â”€â”€ vite.svg
-â”œâ”€â”€ lib/
-â”‚   â””â”€â”€ utils.ts                 # Utility functions (clsx + tailwind-merge)
-â”œâ”€â”€ App.tsx
-â”œâ”€â”€ main.tsx
-â””â”€â”€ index.css
+├── components/
+│   ├── demo.tsx                 # Demo wrapper with fonts
+│   └── ui/
+│       └── stone-house-scroll-hero.tsx  # Main scroll experience component
+├── assets/
+│   ├── hero.png
+│   ├── react.svg
+│   └── vite.svg
+├── lib/
+│   └── utils.ts                 # Utility functions (clsx + tailwind-merge)
+├── App.tsx
+├── main.tsx
+└── index.css
 ```
 
 ## Deployment
@@ -107,7 +107,7 @@ vercel --prod
 
 ### Other Platforms
 
-The build outputs static files to `dist/` â€” deploy anywhere that serves static assets (Netlify, Cloudflare Pages, GitHub Pages, etc.)
+The build outputs static files to `dist/` — deploy anywhere that serves static assets (Netlify, Cloudflare Pages, GitHub Pages, etc.)
 
 ## Credits
 
@@ -118,4 +118,4 @@ The build outputs static files to `dist/` â€” deploy anywhere that serves s
 
 ## License
 
-Private project â€” all rights reserved.
+Private project — all rights reserved.
